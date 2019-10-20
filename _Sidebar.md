@@ -4,10 +4,19 @@
 <summary>向玩家或控制台发送信息</summary>
 
 #### 发送信息
+* [获取信息管理器](https://github.com/Yun-Shan/LMC-Core/wiki/获取信息管理器)
 * [发送信息](https://github.com/Yun-Shan/LMC-Core/wiki/发送信息)
 * [信息参数](https://github.com/Yun-Shan/LMC-Core/wiki/信息参数)
 #### 信息文件规范
 * [标准信息文件](https://github.com/Yun-Shan/LMC-Core/wiki/标准信息文件)
 * [分组信息文件](https://github.com/Yun-Shan/LMC-Core/wiki/分组信息文件)
 * [信息优先级](https://github.com/Yun-Shan/LMC-Core/wiki/信息优先级)
+</details>
+
+<details>
+<summary>读取配置</summary>
+
+#### 读取配置
+* [获取配置管理器](https://github.com/Yun-Shan/LMC-Core/wiki/获取配置管理器)
+* [普通方式读取配置](https://github.com/Yun-Shan/LMC-Core/wiki/普通方式读取配置)
 </details>
