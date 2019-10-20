@@ -19,4 +19,5 @@
 #### 读取配置
 * [获取配置管理器](https://github.com/Yun-Shan/LMC-Core/wiki/获取配置管理器)
 * [普通方式读取配置](https://github.com/Yun-Shan/LMC-Core/wiki/普通方式读取配置)
+* [注解方式读取配置](https://github.com/Yun-Shan/LMC-Core/wiki/注解方式读取配置)
 </details>
