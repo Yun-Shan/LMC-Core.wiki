@@ -6,7 +6,7 @@
 #### 发送信息
 * [获取信息管理器](https://github.com/Yun-Shan/LMC-Core/wiki/获取信息管理器)
 * [发送信息](https://github.com/Yun-Shan/LMC-Core/wiki/发送信息)
-* [信息参数](https://github.com/Yun-Shan/LMC-Core/wiki/信息参数)
+* [信息参数及变量](https://github.com/Yun-Shan/LMC-Core/wiki/信息参数及变量)
 #### 信息文件规范
 * [标准信息文件](https://github.com/Yun-Shan/LMC-Core/wiki/标准信息文件)
 * [分组信息文件](https://github.com/Yun-Shan/LMC-Core/wiki/分组信息文件)
