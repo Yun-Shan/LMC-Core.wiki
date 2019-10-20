@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Yun-Shan/LMC-Core/wiki)
 ### [快速起步](https://github.com/Yun-Shan/LMC-Core/wiki/快速起步)
 <details>
-<summary>向玩家或控制台发送信息</summary>
+<summary>发送信息</summary>
 
 #### 发送信息
 * [获取信息管理器](https://github.com/Yun-Shan/LMC-Core/wiki/获取信息管理器)
