@@ -41,4 +41,5 @@
 <summary>GUI</summary>
 
 * [箱子界面](https://github.com/Yun-Shan/LMC-Core/wiki/箱子界面)
+* [牌子界面](https://github.com/Yun-Shan/LMC-Core/wiki/牌子界面)
 </details>
