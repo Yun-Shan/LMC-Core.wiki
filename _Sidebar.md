@@ -21,3 +21,12 @@
 * [普通方式读取配置](https://github.com/Yun-Shan/LMC-Core/wiki/普通方式读取配置)
 * [注解方式读取配置](https://github.com/Yun-Shan/LMC-Core/wiki/注解方式读取配置)
 </details>
+
+<details>
+<summary>命令系统</summary>
+
+#### 注册命令
+* [获取命令管理器](https://github.com/Yun-Shan/LMC-Core/wiki/获取命令管理器)
+* [注册普通命令](https://github.com/Yun-Shan/LMC-Core/wiki/注册普通命令)
+* [注册注解式命令](https://github.com/Yun-Shan/LMC-Core/wiki/注册注解式命令)
+</details>
