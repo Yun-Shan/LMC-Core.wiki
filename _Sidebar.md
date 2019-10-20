@@ -30,3 +30,15 @@
 * [注册普通命令](https://github.com/Yun-Shan/LMC-Core/wiki/注册普通命令)
 * [注册注解式命令](https://github.com/Yun-Shan/LMC-Core/wiki/注册注解式命令)
 </details>
+
+<details>
+<summary>异常处理</summary>
+
+* [异常处理](https://github.com/Yun-Shan/LMC-Core/wiki/异常处理)
+</details>
+
+<details>
+<summary>GUI</summary>
+
+* [箱子界面](https://github.com/Yun-Shan/LMC-Core/wiki/箱子界面)
+</details>
